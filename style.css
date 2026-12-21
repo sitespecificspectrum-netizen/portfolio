@@ -1,7 +1,7 @@
 :root {
   --bg: #fff;
   --fg: #161616;
-  --muted: #777;
+  --muted: #6b6b6b;
   --line: #e8e8e8;
   --gutter: clamp(16px, 4vw, 48px);
 }

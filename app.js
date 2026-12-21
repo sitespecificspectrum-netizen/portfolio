@@ -4,6 +4,9 @@ const CATEGORIES = { all: "전체", exhibition: "개인전", project: "프로젝
 const img = (name) => `images/${name}.jpg`;
 let filter = "all";
 
+// pages.js(window.WORK_IMAGES)의 사진 목록을 각 작품에 붙입니다.
+WORKS.forEach((w) => { w.images = (window.WORK_IMAGES || {})[w.id] || []; });
+
 function esc(s) {
   return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
@@ -17,7 +20,7 @@ function card(w) {
 function home() {
   const latest = WORKS[0];
   app.innerHTML = `
-    <section class="hero"><a href="#/works/${latest.id}"><img src="${img(latest.images[2])}" alt="${esc(latest.title)}"></a>
+    <section class="hero"><a href="#/works/${latest.id}"><img src="${img(latest.images[2] || latest.images[0])}" alt="${esc(latest.title)}"></a>
       <p>${esc(latest.title)}, ${latest.year} — ${esc(latest.info)}</p></section>
     <div class="grid">${WORKS.slice(0, 6).map(card).join("")}</div>`;
 }
