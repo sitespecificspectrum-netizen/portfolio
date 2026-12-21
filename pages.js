@@ -2,6 +2,7 @@
 window.WORK_IMAGES = {
   "gongteo-rhythm": [
     "gongteo-view",
+    "n231f89",
     "nb04687",
     "n82a2e3",
     "n80010a",
@@ -10,8 +11,8 @@ window.WORK_IMAGES = {
     "n93be59"
   ],
   "path-of-danger": [
+    "danger-view",
     "p03",
-    "p04",
     "p05",
     "p06",
     "p07",
@@ -19,8 +20,8 @@ window.WORK_IMAGES = {
     "p09"
   ],
   "table-for-dnd": [
-    "p11",
-    "p10",
+    "dnd-view",
+    "n1d8124",
     "p12",
     "p13"
   ],
