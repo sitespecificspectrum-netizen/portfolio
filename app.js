@@ -20,7 +20,7 @@ function card(w) {
 function home() {
   const latest = WORKS[0];
   app.innerHTML = `
-    <section class="hero"><a href="#/works/${latest.id}"><img src="${img(latest.images[2] || latest.images[0])}" alt="${esc(latest.title)}"></a>
+    <section class="hero"><a href="#/works/${latest.id}"><img src="${img(latest.images[0])}" alt="${esc(latest.title)}"></a>
       <p>${esc(latest.title)}, ${latest.year} — ${esc(latest.info)}</p></section>
     <div class="grid">${WORKS.slice(0, 6).map(card).join("")}</div>`;
 }

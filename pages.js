@@ -1,5 +1,14 @@
 // tools/update-from-pdf.mjs가 만드는 파일이에요. 사진 순서를 바꾸려면 이 파일을 고쳐도 되고, 다음 반영 때도 그 순서가 유지돼요.
 window.WORK_IMAGES = {
+  "gongteo-rhythm": [
+    "gongteo-view",
+    "nb04687",
+    "n82a2e3",
+    "n80010a",
+    "n5d2244",
+    "ne8831f",
+    "n93be59"
+  ],
   "path-of-danger": [
     "p03",
     "p04",
